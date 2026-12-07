@@ -1,0 +1,13 @@
+{
+  "name": "fairtalk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/intervention-tests/*.test.ts tests/scenarios/*.test.ts",
+    "cli": "node --experimental-strip-types scripts/run-conversation.ts"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}
